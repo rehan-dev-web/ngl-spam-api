@@ -1,0 +1,12 @@
+{
+  "name": "ngl-spammer",
+  "version": "1.0.0",
+  "description": "bot buat ngirim pesan ke ngl.link",
+  "main": "api/ngl.js",
+  "dependencies": {
+    "crypto": "^1.0.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
